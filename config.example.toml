@@ -1,0 +1,13 @@
+# 此文件不含账号密码。真实配置请放在 private/config.toml（Git 忽略）。
+# 普通校园网试用命令使用已核对的学校地址，诊断白名单可单独配置。
+mode = "auto" # auto / dorm / campus
+operator = "unknown" # unknown / mobile / unicom / telecom
+portal_hosts = [] # 获取真实 HAR 后填写确切域名或 IP；不使用通配符
+timeout_seconds = 5.0
+poll_seconds = 30.0
+
+[retry]
+max_attempts = 3
+initial_seconds = 30.0
+maximum_seconds = 600.0
+cooldown_seconds = 900.0

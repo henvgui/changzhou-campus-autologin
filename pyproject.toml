@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77,<83"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "campus-autologin"
+version = "0.3.2"
+description = "Windows campus Portal diagnostics and ordinary-campus password login"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx==0.28.1",
+  "keyring==25.7.0; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "pyflakes==3.4.0"]
+
+[project.scripts]
+campus-net = "campus_autologin.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

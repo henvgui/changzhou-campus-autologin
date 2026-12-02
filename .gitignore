@@ -1,0 +1,47 @@
+# Python / build output
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Private inputs: HARs may contain passwords even when called sanitized.
+*.[hH][aA][rR]
+*.[hH][aA][rR].*
+private/
+captures/
+/diagnostics/
+reports/
+logs/
+*.log
+*.log.*
+.env
+.env.*
+config.toml
+config.local.*
+*.local.toml
+*.local.json
+credentials*.json
+credentials*.toml
+credentials*.txt
+secrets*.json
+secrets*.toml
+secrets*.txt
+*.key
+*.pem
+*.pfx
+*.p12
+*.zip
+*.7z
+*.dmp
+
+# Editors / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
